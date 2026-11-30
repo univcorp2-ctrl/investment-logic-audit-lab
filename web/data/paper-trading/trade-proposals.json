@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T02:25:26.776388+09:00",
+  "generated_at": "2026-12-01T05:10:10.103896+09:00",
   "paper_only": true,
   "manual_review_required": true,
   "proposals": [
@@ -41,22 +41,24 @@
         "source_negative_reasons": ""
       },
       "technical": {
-        "price": 24830.0,
-        "price_date": "2026-11-26",
-        "sma20": 29616.0,
-        "sma60": 33007.4351,
-        "price_vs_sma20_pct": -16.1602,
-        "price_vs_sma60_pct": -24.7745,
-        "rsi14": 40.0257,
-        "momentum20_pct": -26.6686,
-        "momentum60_pct": -30.347,
-        "volatility20_pct": 112.5038,
-        "drawdown20_pct": -32.9463,
-        "average_volume20": 23499355.0,
-        "trading_value20": 685462288025.0,
+        "price": 26585.0,
+        "price_date": "2026-11-27",
+        "sma20": 29198.75,
+        "sma60": 32874.523,
+        "price_vs_sma20_pct": -8.9516,
+        "price_vs_sma60_pct": -19.1319,
+        "rsi14": 46.9729,
+        "momentum20_pct": -23.8906,
+        "momentum60_pct": -23.0752,
+        "volatility20_pct": 115.2268,
+        "drawdown20_pct": -28.2069,
+        "average_volume20": 24028655.0,
+        "trading_value20": 693955137750.0,
         "score": 0.0,
         "regime": "DOWNTREND",
-        "positive_reasons": [],
+        "positive_reasons": [
+          "RSIが過熱しすぎない強気圏"
+        ],
         "risk_reasons": [
           "株価が20日移動平均を下回る",
           "20日線が60日線を下回る下降基調",
@@ -69,10 +71,10 @@
       },
       "quote": {
         "valid": false,
-        "current_price": 26585.0,
-        "quote_time": "2026-11-27T06:30:00.000Z",
+        "current_price": 28180.0,
+        "quote_time": "2026-11-30T06:30:00.000Z",
         "verification": "price-discrepancy",
-        "max_difference_pct": 95.8467,
+        "max_difference_pct": 96.0916,
         "risks": [
           "価格ソースの安全判定がfalse",
           "価格ソース間の差が許容値を超える"
@@ -83,7 +85,8 @@
         "confidence": 44.97,
         "reasons": [
           "企業品質スコアが高い",
-          "成長・安定性が良好"
+          "成長・安定性が良好",
+          "RSIが過熱しすぎない強気圏"
         ],
         "risks": [
           "株価が20日移動平均を下回る",
@@ -142,22 +145,24 @@
         "source_negative_reasons": ""
       },
       "technical": {
-        "price": 30550.0,
-        "price_date": "2026-11-26",
-        "sma20": 34752.25,
-        "sma60": 37662.75,
-        "price_vs_sma20_pct": -12.092,
-        "price_vs_sma60_pct": -18.8854,
-        "rsi14": 44.2432,
-        "momentum20_pct": -22.5013,
-        "momentum60_pct": -11.7562,
-        "volatility20_pct": 113.7669,
-        "drawdown20_pct": -26.5448,
-        "average_volume20": 5270300.0,
-        "trading_value20": 182912086850.0,
+        "price": 33600.0,
+        "price_date": "2026-11-27",
+        "sma20": 34352.75,
+        "sma60": 37645.9167,
+        "price_vs_sma20_pct": -2.1912,
+        "price_vs_sma60_pct": -10.7473,
+        "rsi14": 52.8108,
+        "momentum20_pct": -19.2113,
+        "momentum60_pct": -2.9182,
+        "volatility20_pct": 117.972,
+        "drawdown20_pct": -18.7228,
+        "average_volume20": 5384270.0,
+        "trading_value20": 185380502200.0,
         "score": 0.0,
         "regime": "DOWNTREND",
-        "positive_reasons": [],
+        "positive_reasons": [
+          "RSIが過熱しすぎない強気圏"
+        ],
         "risk_reasons": [
           "株価が20日移動平均を下回る",
           "20日線が60日線を下回る下降基調",
@@ -170,10 +175,10 @@
       },
       "quote": {
         "valid": false,
-        "current_price": 33600.0,
-        "quote_time": "2026-11-27T06:30:00.000Z",
+        "current_price": 34850.0,
+        "quote_time": "2026-11-30T06:30:00.000Z",
         "verification": "price-discrepancy",
-        "max_difference_pct": 96.7138,
+        "max_difference_pct": 96.8398,
         "risks": [
           "価格ソースの安全判定がfalse",
           "価格ソース間の差が許容値を超える"
@@ -183,7 +188,8 @@
         "action": "SIM_SELL",
         "confidence": 40.87,
         "reasons": [
-          "企業品質スコアが高い"
+          "企業品質スコアが高い",
+          "RSIが過熱しすぎない強気圏"
         ],
         "risks": [
           "株価が20日移動平均を下回る",
