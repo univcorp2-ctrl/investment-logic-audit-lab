@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T04:20:26.331691+00:00",
+  "generated_at": "2026-12-03T08:57:19.993323+00:00",
   "paper_only": true,
   "thresholds": {
     "portfolio_drawdown_alert_pct": -8.0,
@@ -23,7 +23,7 @@
     "unrealized_loss_pct_of_seed": 0.0,
     "max_drawdown_pct": -2.4199496907684415,
     "current_drawdown_pct": -2.4199496907684415,
-    "observations": 41
+    "observations": 42
   },
   "causes": [
     {
@@ -32,10 +32,10 @@
       "title": "テクニカル悪化が複数銘柄で発生",
       "evidence": [
         "キオクシアホールディングス Technical 29.0",
-        "ＪＸ金属 Technical 0.0",
-        "三井金属 Technical 0.0",
+        "ＪＸ金属 Technical 11.0",
+        "三井金属 Technical 11.0",
         "フジクラ Technical 0.0",
-        "アドバンテスト Technical 11.0",
+        "アドバンテスト Technical 29.0",
         "東京エレクトロン Technical 29.0"
       ],
       "explanation": "トレンド崩れ・負のモメンタム・高ボラ化が含み損を拡大させる典型要因です。"
@@ -57,7 +57,7 @@
       "title": "ファンダメンタルが古い",
       "evidence": [
         "実効cutoff 2026-05-11",
-        "評価時点から約205日"
+        "評価時点から約206日"
       ],
       "explanation": "Freeの遅延データでは、現在の決算・業績変化が投資判断へ反映されるまで時間差があります。"
     },
@@ -104,9 +104,9 @@
   ],
   "stability_plan": {
     "goal": "勝率の最大化ではなく、期待値・ドローダウン・再現性のバランスを改善する",
-    "rule_change_allowed": false,
+    "rule_change_allowed": true,
     "preferred_evidence_reached": false,
-    "observations": 41,
+    "observations": 42,
     "minimum_observations": 42,
     "preferred_observations": 60,
     "principles": [
@@ -116,7 +116,7 @@
       "ポジションサイズと損失上限を先に固定し、銘柄選択の失敗が全資産へ波及しないようにする",
       "有料データは鮮度と検証期間を改善するが、勝率や収益を保証しない"
     ],
-    "status": "履歴不足のためルール変更は参考提案のみ"
+    "status": "変更候補を比較可能"
   },
   "disclaimer": "原因分析と改善案はデモ研究用です。安定利益や勝率を保証せず、十分なOOS検証なしに自動採用しません。"
 }

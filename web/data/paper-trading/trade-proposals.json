@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T13:20:25.434072+09:00",
+  "generated_at": "2026-12-03T17:57:19.170580+09:00",
   "paper_only": true,
   "manual_review_required": true,
   "proposals": [
@@ -41,39 +41,39 @@
         "source_negative_reasons": ""
       },
       "technical": {
-        "price": 28495.0,
-        "price_date": "2026-12-02",
-        "sma20": 28052.5,
-        "sma60": 32583.5841,
-        "price_vs_sma20_pct": 1.5774,
-        "price_vs_sma60_pct": -12.548,
-        "rsi14": 43.4102,
-        "momentum20_pct": -20.3383,
-        "momentum60_pct": -14.5103,
-        "volatility20_pct": 113.5633,
-        "drawdown20_pct": -17.573,
-        "average_volume20": 23789275.0,
-        "trading_value20": 664281463300.0,
-        "score": 11.0,
+        "price": 29680.0,
+        "price_date": "2026-12-03",
+        "sma20": 27776.25,
+        "sma60": 32526.122,
+        "price_vs_sma20_pct": 6.8539,
+        "price_vs_sma60_pct": -8.7503,
+        "rsi14": 49.3215,
+        "momentum20_pct": -14.1452,
+        "momentum60_pct": -8.6565,
+        "volatility20_pct": 115.7523,
+        "drawdown20_pct": -5.598,
+        "average_volume20": 24259560.0,
+        "trading_value20": 671671722050.0,
+        "score": 29.0,
         "regime": "DOWNTREND",
         "positive_reasons": [
-          "株価が20日移動平均を上回る"
+          "株価が20日移動平均を上回る",
+          "RSIが過熱しすぎない強気圏"
         ],
         "risk_reasons": [
           "20日線が60日線を下回る下降基調",
           "20日モメンタムがマイナス",
           "60日モメンタムがマイナス",
-          "20日高値からの下落が大きい",
           "短期ボラティリティが高い"
         ],
         "missing": []
       },
       "quote": {
         "valid": false,
-        "current_price": 28175.0,
-        "quote_time": "2026-12-02T04:05:19.000Z",
+        "current_price": 29680.0,
+        "quote_time": "2026-12-03T06:30:00.000Z",
         "verification": "price-discrepancy",
-        "max_difference_pct": 96.1131,
+        "max_difference_pct": 96.3211,
         "risks": [
           "価格ソースの安全判定がfalse",
           "価格ソース間の差が許容値を超える"
@@ -81,17 +81,17 @@
       },
       "decision": {
         "action": "SIM_SELL",
-        "confidence": 47.17,
+        "confidence": 50.77,
         "reasons": [
           "企業品質スコアが高い",
           "成長・安定性が良好",
-          "株価が20日移動平均を上回る"
+          "株価が20日移動平均を上回る",
+          "RSIが過熱しすぎない強気圏"
         ],
         "risks": [
           "20日線が60日線を下回る下降基調",
           "20日モメンタムがマイナス",
           "60日モメンタムがマイナス",
-          "20日高値からの下落が大きい",
           "短期ボラティリティが高い",
           "価格ソースの安全判定がfalse",
           "価格ソース間の差が許容値を超える"
@@ -143,19 +143,19 @@
         "source_negative_reasons": ""
       },
       "technical": {
-        "price": 37580.0,
-        "price_date": "2026-12-02",
-        "sma20": 33715.75,
-        "sma60": 37740.25,
-        "price_vs_sma20_pct": 11.4613,
-        "price_vs_sma60_pct": -0.4246,
-        "rsi14": 50.7014,
-        "momentum20_pct": -7.7112,
-        "momentum60_pct": 13.6034,
-        "volatility20_pct": 115.7526,
-        "drawdown20_pct": -3.9612,
-        "average_volume20": 5312590.0,
-        "trading_value20": 179039679400.0,
+        "price": 39090.0,
+        "price_date": "2026-12-03",
+        "sma20": 33657.25,
+        "sma60": 37833.75,
+        "price_vs_sma20_pct": 16.1414,
+        "price_vs_sma60_pct": 3.3204,
+        "rsi14": 54.8776,
+        "momentum20_pct": -0.1022,
+        "momentum60_pct": 20.8346,
+        "volatility20_pct": 115.2235,
+        "drawdown20_pct": 0.0,
+        "average_volume20": 5414245.0,
+        "trading_value20": 182435324650.0,
         "score": 49.0,
         "regime": "NEUTRAL",
         "positive_reasons": [
@@ -172,10 +172,10 @@
       },
       "quote": {
         "valid": false,
-        "current_price": 36890.0,
-        "quote_time": "2026-12-02T04:05:20.000Z",
+        "current_price": 39090.0,
+        "quote_time": "2026-12-03T06:30:00.000Z",
         "verification": "price-discrepancy",
-        "max_difference_pct": 97.0314,
+        "max_difference_pct": 97.2067,
         "risks": [
           "価格ソースの安全判定がfalse",
           "価格ソース間の差が許容値を超える"

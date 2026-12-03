@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T04:20:25.977954+00:00",
+  "generated_at": "2026-12-03T08:57:19.684228+00:00",
   "paper_only": true,
   "sample": {
-    "observations": 41,
+    "observations": 42,
     "start_date": "2026-08-03T00:00:00",
-    "end_date": "2026-12-02T00:00:00",
+    "end_date": "2026-12-03T00:00:00",
     "seed_cost_basis": 30722100.0,
     "current_equity": 30956100.0,
     "status": {
@@ -38,7 +38,7 @@
     "cagr_pct": {
       "value": null,
       "status": "insufficient_history",
-      "note": "60営業日以上を推奨。現在41日。"
+      "note": "60営業日以上を推奨。現在42日。"
     },
     "best_day_pct": {
       "value": 2.524862380556714,
@@ -51,14 +51,14 @@
       "note": null
     },
     "average_daily_return_pct": {
-      "value": 0.020108855758379857,
+      "value": 0.019630073478418435,
       "status": "ok",
       "note": null
     }
   },
   "risk": {
     "annualized_volatility_pct": {
-      "value": 8.999951174355775,
+      "value": 8.89229661377377,
       "status": "ok",
       "note": null
     },
@@ -78,17 +78,17 @@
       "note": null
     },
     "ulcer_index": {
-      "value": 1.8200891197392974,
+      "value": 1.8362663171670213,
       "status": "ok",
       "note": null
     },
     "pain_index_pct": {
-      "value": 1.572635273118091,
+      "value": 1.5923402595750757,
       "status": "ok",
       "note": null
     },
     "historical_var_95_pct": {
-      "value": -0.6641701183338728,
+      "value": -0.6518434081246689,
       "status": "ok",
       "note": null
     },
@@ -98,12 +98,12 @@
       "note": null
     },
     "skewness": {
-      "value": 1.1628268408458464,
+      "value": 1.1784429062319821,
       "status": "ok",
       "note": null
     },
     "excess_kurtosis": {
-      "value": 10.461129931796998,
+      "value": 10.76197489381488,
       "status": "ok",
       "note": null
     }
@@ -112,17 +112,17 @@
     "sharpe_ratio": {
       "value": null,
       "status": "insufficient_history",
-      "note": "60営業日以上を推奨。現在41日。"
+      "note": "60営業日以上を推奨。現在42日。"
     },
     "sortino_ratio": {
       "value": null,
       "status": "insufficient_history",
-      "note": "60営業日以上を推奨。現在41日。"
+      "note": "60営業日以上を推奨。現在42日。"
     },
     "calmar_ratio": {
       "value": null,
       "status": "insufficient_history",
-      "note": "60営業日以上を推奨。現在41日。"
+      "note": "60営業日以上を推奨。現在42日。"
     },
     "recovery_factor": {
       "value": 0.3147586096131306,
@@ -233,12 +233,12 @@
       "note": null
     },
     "daily_win_rate_pct": {
-      "value": 34.146341463414636,
+      "value": 33.33333333333333,
       "status": "ok",
       "note": null
     },
     "daily_loss_rate_pct": {
-      "value": 21.951219512195124,
+      "value": 21.428571428571427,
       "status": "ok",
       "note": null
     },
@@ -256,49 +256,49 @@
     "recovery_date": null,
     "drawdown_duration_periods": 15,
     "recovery_duration_periods": null,
-    "time_under_water_periods": 37
+    "time_under_water_periods": 38
   },
   "benchmark": {
     "name": "TOPIX連動型上場投資信託 (1306.T proxy)",
     "symbol": "1306.T",
-    "paired_observations": 36,
+    "paired_observations": 37,
     "total_return_pct": {
-      "value": -5.190148415326757,
+      "value": -3.95170471082098,
       "status": "ok",
       "note": null
     },
     "excess_return_pct": {
-      "value": 5.582292306999992,
+      "value": 4.343848602494216,
       "status": "ok",
       "note": null
     },
     "beta": {
-      "value": 0.019875333006230286,
+      "value": 0.01916289138102872,
       "status": "ok",
       "note": null
     },
     "alpha_annual_pct": {
-      "value": 3.8637646666570378,
+      "value": 3.5650029343484566,
       "status": "ok",
       "note": null
     },
     "tracking_error_pct": {
-      "value": 27.75060113279581,
+      "value": 27.726603496651503,
       "status": "ok",
       "note": null
     },
     "information_ratio": {
-      "value": 1.328204158209262,
+      "value": 0.9715857261196256,
       "status": "ok",
       "note": null
     },
     "correlation": {
-      "value": 0.05527784998506447,
+      "value": 0.05403639136790968,
       "status": "ok",
       "note": null
     },
     "up_capture_pct": {
-      "value": 5.947056659291143,
+      "value": 5.516166226355991,
       "status": "ok",
       "note": null
     },
@@ -555,6 +555,12 @@
         "equity": 30956100.0,
         "total_pnl": 234000.0,
         "cumulative_return_pct": 0.7617
+      },
+      {
+        "date": "2026-12-03",
+        "equity": 30956100.0,
+        "total_pnl": 234000.0,
+        "cumulative_return_pct": 0.7617
       }
     ],
     "daily_pnl": [
@@ -762,6 +768,11 @@
         "date": "2026-12-02",
         "daily_pnl": 0.0,
         "daily_return_pct": 0.0
+      },
+      {
+        "date": "2026-12-03",
+        "daily_pnl": 0.0,
+        "daily_return_pct": 0.0
       }
     ],
     "drawdown": [
@@ -928,6 +939,10 @@
       {
         "date": "2026-12-02",
         "drawdown_pct": -2.4199496907684415
+      },
+      {
+        "date": "2026-12-03",
+        "drawdown_pct": -2.4199496907684415
       }
     ],
     "contributions": [
@@ -967,7 +982,7 @@
     ]
   },
   "warnings": [
-    "Sharpe・Sortino・CAGR・Calmarは60営業日以上で表示。現在41日。"
+    "Sharpe・Sortino・CAGR・Calmarは60営業日以上で表示。現在42日。"
   ],
   "definitions": {
     "risk_reward_ratio": "決済トレードの平均利益 / 平均損失の絶対値。決済が無い場合のみ日次リターンを代理使用。",
