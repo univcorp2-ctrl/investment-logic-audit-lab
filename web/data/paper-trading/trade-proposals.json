@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:57:19.170580+09:00",
+  "generated_at": "2026-12-05T00:52:35.189188+09:00",
   "paper_only": true,
   "manual_review_required": true,
   "proposals": [
@@ -70,10 +70,10 @@
       },
       "quote": {
         "valid": false,
-        "current_price": 29680.0,
-        "quote_time": "2026-12-03T06:30:00.000Z",
+        "current_price": 27950.0,
+        "quote_time": "2026-12-04T06:30:00.000Z",
         "verification": "price-discrepancy",
-        "max_difference_pct": 96.3211,
+        "max_difference_pct": 96.0072,
         "risks": [
           "価格ソースの安全判定がfalse",
           "価格ソース間の差が許容値を超える"
@@ -172,10 +172,10 @@
       },
       "quote": {
         "valid": false,
-        "current_price": 39090.0,
-        "quote_time": "2026-12-03T06:30:00.000Z",
+        "current_price": 36940.0,
+        "quote_time": "2026-12-04T06:30:00.000Z",
         "verification": "price-discrepancy",
-        "max_difference_pct": 97.2067,
+        "max_difference_pct": 96.9789,
         "risks": [
           "価格ソースの安全判定がfalse",
           "価格ソース間の差が許容値を超える"
