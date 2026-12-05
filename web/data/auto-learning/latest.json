@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T09:01:20.402224+00:00",
+  "generated_at": "2026-12-05T09:21:49.125360+00:00",
   "model": "gated-walk-forward-rule-selection-v1",
   "mode": "learning_only",
   "paper_only": true,
   "real_order_allowed": false,
   "candidate": {
     "strategy": "low_volatility",
-    "objective_score": -3.266058,
+    "objective_score": -2.993748,
     "metrics": {
       "status": "ok",
-      "observations": 136,
-      "total_return_pct": -9.90982772657314,
-      "cagr_pct": -17.58240820937509,
-      "volatility_pct": 41.08152941606184,
-      "sharpe": -0.2638933398599089,
-      "sortino": -0.40001334198984695,
+      "observations": 141,
+      "total_return_pct": -8.557101657307797,
+      "cagr_pct": -14.775212544497185,
+      "volatility_pct": 41.123242552192615,
+      "sharpe": -0.18184739907046693,
+      "sortino": -0.27495590831034805,
       "max_drawdown_pct": -31.991421232944084,
       "turnover": 13.0,
-      "hit_rate_pct": 52.20588235294118,
-      "profit_factor": 0.9588514675695408
+      "hit_rate_pct": 51.77304964539007,
+      "profit_factor": 0.9714722227052077
     },
-    "baseline_excess_pct": 23.050924996761076,
-    "sharpe_improvement": 0.7082960643904032,
+    "baseline_excess_pct": 21.171716995994306,
+    "sharpe_improvement": 0.5952869226467743,
     "drawdown_worsening_pct": 0.0,
     "proposed_overrides": {
       "buy_quality": 60.0,
@@ -66,7 +66,7 @@
     {
       "name": "operational_observations",
       "passed": false,
-      "actual": 84,
+      "actual": 89,
       "required": 169,
       "explanation": "学習126日・purge1日・OOS42日以上を確保する"
     },
@@ -111,14 +111,14 @@
     {
       "name": "sharpe_improvement",
       "passed": true,
-      "actual": 0.7082960643904032,
+      "actual": 0.5952869226467743,
       "required": 0.15,
       "explanation": "ベースラインよりリスク調整後収益が改善する"
     },
     {
       "name": "baseline_excess",
       "passed": true,
-      "actual": 23.050924996761076,
+      "actual": 21.171716995994306,
       "required": 1.0,
       "explanation": "ベースラインに対して十分なOOS超過収益がある"
     },
@@ -148,7 +148,7 @@
     "required": 2
   },
   "observations": {
-    "operational": 84,
+    "operational": 89,
     "required_operational": 169,
     "oos": 0,
     "required_oos": 42
