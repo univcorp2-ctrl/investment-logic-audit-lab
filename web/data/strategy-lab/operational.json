@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T08:19:51.310691+00:00",
+  "generated_at": "2026-12-05T08:17:33.374513+00:00",
   "snapshot_generated_at": "2026-08-03T14:07:31.566915+09:00",
   "operational_start": "2026-08-04T00:00:00+09:00",
   "data_errors": {},
@@ -8,23 +8,23 @@
   "status": "insufficient_history",
   "lookahead_safe": true,
   "evaluation_start": "2026-08-04T00:00:00+09:00",
-  "evaluation_end": "2026-11-27T00:00:00+09:00",
-  "observations": 77,
+  "evaluation_end": "2026-12-04T00:00:00+09:00",
+  "observations": 82,
   "strategies": [
     {
       "name": "baseline_equal_weight",
       "metrics": {
         "status": "ok",
-        "observations": 77,
-        "total_return_pct": -30.855759959196185,
-        "cagr_pct": -70.10730189570712,
-        "volatility_pct": 55.32061821812258,
-        "sharpe": -1.8955485026780876,
-        "sortino": -2.4004605282545075,
+        "observations": 82,
+        "total_return_pct": -27.522345068481325,
+        "cagr_pct": -62.813660235346994,
+        "volatility_pct": 56.082375759688254,
+        "sharpe": -1.4750213252382618,
+        "sortino": -1.898126305513676,
         "max_drawdown_pct": -43.254045301711756,
         "turnover": 0.9999999999999999,
-        "hit_rate_pct": 50.649350649350644,
-        "profit_factor": 0.7222169355337441
+        "hit_rate_pct": 51.21951219512195,
+        "profit_factor": 0.7773750778120813
       },
       "baseline_excess_pct": 0.0
     },
@@ -32,92 +32,92 @@
       "name": "trend_confirmed",
       "metrics": {
         "status": "ok",
-        "observations": 77,
-        "total_return_pct": -6.141323761053874,
-        "cagr_pct": -18.732612426660467,
-        "volatility_pct": 42.62615599713769,
-        "sharpe": -0.2656522862056776,
-        "sortino": -0.2630836102248303,
-        "max_drawdown_pct": -27.572494123176995,
-        "turnover": 22.666666666666668,
-        "hit_rate_pct": 40.25974025974026,
-        "profit_factor": 0.9454591176541107
+        "observations": 82,
+        "total_return_pct": -14.396640935652416,
+        "cagr_pct": -37.97986275837033,
+        "volatility_pct": 43.47899977745478,
+        "sharpe": -0.8724028526991576,
+        "sortino": -0.8682381373082707,
+        "max_drawdown_pct": -28.169945429122578,
+        "turnover": 24.666666666666668,
+        "hit_rate_pct": 39.02439024390244,
+        "profit_factor": 0.8315403248575161
       },
-      "baseline_excess_pct": 24.71443619814231
+      "baseline_excess_pct": 13.12570413282891
     },
     {
       "name": "quality_value",
       "metrics": {
         "status": "ok",
-        "observations": 77,
-        "total_return_pct": -19.987130796340182,
-        "cagr_pct": -51.7976090329999,
-        "volatility_pct": 55.23379571998207,
-        "sharpe": -1.0369293615401387,
-        "sortino": -1.2634846287198422,
+        "observations": 82,
+        "total_return_pct": -15.66038852781919,
+        "cagr_pct": -40.75080340309134,
+        "volatility_pct": 55.54396329461137,
+        "sharpe": -0.6579353603966271,
+        "sortino": -0.817278521250132,
         "max_drawdown_pct": -37.31572016279034,
         "turnover": 1.0,
-        "hit_rate_pct": 54.54545454545454,
-        "profit_factor": 0.8384713095726588
+        "hit_rate_pct": 54.87804878048781,
+        "profit_factor": 0.8950577451161801
       },
-      "baseline_excess_pct": 10.868629162856003
+      "baseline_excess_pct": 11.861956540662135
     },
     {
       "name": "low_volatility",
       "metrics": {
         "status": "ok",
-        "observations": 77,
-        "total_return_pct": -18.54018106187597,
-        "cagr_pct": -48.88572929285867,
-        "volatility_pct": 38.619536889358486,
-        "sharpe": -1.5395408620247208,
-        "sortino": -1.9985858319213854,
+        "observations": 82,
+        "total_return_pct": -17.31704186817128,
+        "cagr_pct": -44.25508129760043,
+        "volatility_pct": 38.88323945662259,
+        "sharpe": -1.3041432729638687,
+        "sortino": -1.709383403028099,
         "max_drawdown_pct": -29.52052364830071,
         "turnover": 6.199999999999999,
-        "hit_rate_pct": 49.35064935064935,
-        "profit_factor": 0.7752697765047417
+        "hit_rate_pct": 48.78048780487805,
+        "profit_factor": 0.8066133981509747
       },
-      "baseline_excess_pct": 12.315578897320215
+      "baseline_excess_pct": 10.205303200310045
     },
     {
       "name": "inverse_volatility",
       "metrics": {
         "status": "ok",
-        "observations": 77,
-        "total_return_pct": -22.83102310413696,
-        "cagr_pct": -57.18156465861237,
-        "volatility_pct": 43.32255059736931,
-        "sharpe": -1.7344144479608552,
-        "sortino": -2.1786040911112976,
-        "max_drawdown_pct": -34.56316632227724,
-        "turnover": 3.723942457618902,
-        "hit_rate_pct": 50.649350649350644,
-        "profit_factor": 0.742168035625361
+        "observations": 82,
+        "total_return_pct": -21.526395682851373,
+        "cagr_pct": -52.52470742318798,
+        "volatility_pct": 43.376989473923736,
+        "sharpe": -1.494573215164535,
+        "sortino": -1.8815654099769388,
+        "max_drawdown_pct": -34.56316632227725,
+        "turnover": 3.8790817260290993,
+        "hit_rate_pct": 50.0,
+        "profit_factor": 0.7741510216342822
       },
-      "baseline_excess_pct": 8.024736855059224
+      "baseline_excess_pct": 5.995949385629952
     },
     {
       "name": "momentum_confirmed",
       "metrics": {
         "status": "ok",
-        "observations": 77,
-        "total_return_pct": -13.315791781316088,
-        "cagr_pct": -37.35383330193977,
-        "volatility_pct": 42.26165197342198,
-        "sharpe": -0.8917699396938448,
-        "sortino": -1.1544303441104218,
+        "observations": 82,
+        "total_return_pct": -20.99486019044925,
+        "cagr_pct": -51.52951061370186,
+        "volatility_pct": 43.084066289890536,
+        "sharpe": -1.4599450510768115,
+        "sortino": -1.824945261245205,
         "max_drawdown_pct": -29.083196920636244,
-        "turnover": 36.400000000000006,
-        "hit_rate_pct": 40.25974025974026,
-        "profit_factor": 0.8513470216660441
+        "turnover": 37.400000000000006,
+        "hit_rate_pct": 39.02439024390244,
+        "profit_factor": 0.7657228457579878
       },
-      "baseline_excess_pct": 17.539968177880098
+      "baseline_excess_pct": 6.527484878032077
     }
   ],
   "walk_forward": {
     "status": "insufficient_history",
     "required_days": 148,
-    "available_days": 77,
+    "available_days": 82,
     "windows": [],
     "selected_strategy": null
   },
