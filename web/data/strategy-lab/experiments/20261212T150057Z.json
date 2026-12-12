@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-12T15:00:57.360679+00:00",
+  "purpose": "research_only",
+  "auto_adopt": false,
+  "fundamental_cutoff": "2026-05-11T00:00:00+09:00",
+  "evaluation_start": "2026-05-12T00:00:00+09:00",
+  "evaluation_end": "2026-12-11T00:00:00+09:00",
+  "observations": 146,
+  "symbols": [
+    "8035.T",
+    "6857.T",
+    "5803.T",
+    "5016.T",
+    "6920.T",
+    "9983.T",
+    "7974.T",
+    "285A.T",
+    "9984.T",
+    "5706.T"
+  ],
+  "data_errors": {},
+  "config": {
+    "fee_bps": 5.0,
+    "slippage_bps": 2.0,
+    "train_days": 126,
+    "test_days": 21,
+    "purge_days": 1,
+    "min_oos_days": 42,
+    "annualization": 252
+  },
+  "engine": {
+    "primary": "pandas",
+    "vectorbt": {
+      "available": true,
+      "version": "1.1.2",
+      "validation_total_return_pct": -33.60508709529281,
+      "status": "validated"
+    },
+    "qlib_pattern": "experiment manifest only; Qlib is not installed",
+    "bt_pattern": "not installed; existing portfolio backtester overlaps"
+  },
+  "strategies": [
+    {
+      "name": "baseline_equal_weight",
+      "metrics": {
+        "status": "ok",
+        "observations": 146,
+        "total_return_pct": -33.60508709529281,
+        "cagr_pct": -50.6826421630979,
+        "volatility_pct": 58.34605095519802,
+        "sharpe": -0.9153103856926887,
+        "sortino": -1.3392517865740745,
+        "max_drawdown_pct": -50.911374136498274,
+        "turnover": 0.9999999999999999,
+        "hit_rate_pct": 52.054794520547944,
+        "profit_factor": 0.8618551715156874
+      },
+      "baseline_excess_pct": 0.0
+    },
+    {
+      "name": "trend_confirmed",
+      "metrics": {
+        "status": "ok",
+        "observations": 146,
+        "total_return_pct": -25.551691238237563,
+        "cagr_pct": -39.90782314596352,
+        "volatility_pct": 49.30633346290241,
+        "sharpe": -0.7813200728880638,
+        "sortino": -0.9230087832134279,
+        "max_drawdown_pct": -46.1316440460824,
+        "turnover": 44.75238095238095,
+        "hit_rate_pct": 39.726027397260275,
+        "profit_factor": 0.8609280751622265
+      },
+      "baseline_excess_pct": 8.053395857055246
+    },
+    {
+      "name": "quality_value",
+      "metrics": {
+        "status": "ok",
+        "observations": 146,
+        "total_return_pct": -20.80659534517678,
+        "cagr_pct": -33.14491224347912,
+        "volatility_pct": 56.39451495292131,
+        "sharpe": -0.4285852978620115,
+        "sortino": -0.6218106737553843,
+        "max_drawdown_pct": -37.315720162790356,
+        "turnover": 1.0,
+        "hit_rate_pct": 52.054794520547944,
+        "profit_factor": 0.9330806761227517
+      },
+      "baseline_excess_pct": 12.798491750116028
+    },
+    {
+      "name": "low_volatility",
+      "metrics": {
+        "status": "ok",
+        "observations": 146,
+        "total_return_pct": -14.008616793069084,
+        "cagr_pct": -22.933183084044174,
+        "volatility_pct": 41.24643805265212,
+        "sharpe": -0.4237329340511463,
+        "sortino": -0.6413503360300928,
+        "max_drawdown_pct": -31.991421232944084,
+        "turnover": 13.000000000000002,
+        "hit_rate_pct": 51.369863013698634,
+        "profit_factor": 0.9349214208677049
+      },
+      "baseline_excess_pct": 19.596470302223725
+    },
+    {
+      "name": "inverse_volatility",
+      "metrics": {
+        "status": "ok",
+        "observations": 146,
+        "total_return_pct": -22.50887297719598,
+        "cagr_pct": -35.60592952249333,
+        "volatility_pct": 44.19981302937844,
+        "sharpe": -0.7721358535380783,
+        "sortino": -1.087587934641289,
+        "max_drawdown_pct": -38.29305049455116,
+        "turnover": 6.379217683002088,
+        "hit_rate_pct": 52.054794520547944,
+        "profit_factor": 0.8800952837028906
+      },
+      "baseline_excess_pct": 11.096214118096828
+    },
+    {
+      "name": "momentum_confirmed",
+      "metrics": {
+        "status": "ok",
+        "observations": 146,
+        "total_return_pct": -25.354891842260486,
+        "cagr_pct": -39.63338087974698,
+        "volatility_pct": 50.13816590089151,
+        "sharpe": -0.7544888370090944,
+        "sortino": -1.1111846604933286,
+        "max_drawdown_pct": -45.65052625425074,
+        "turnover": 59.76507936507937,
+        "hit_rate_pct": 41.0958904109589,
+        "profit_factor": 0.8760755242403733
+      },
+      "baseline_excess_pct": 8.250195253032324
+    }
+  ],
+  "walk_forward": {
+    "status": "insufficient_history",
+    "required_days": 148,
+    "available_days": 146,
+    "windows": [],
+    "selected_strategy": null
+  },
+  "research_candidate": null,
+  "adoption_status": "not_eligible_insufficient_validation",
+  "warnings": [
+    "Walk-forward validation has insufficient post-cutoff history; no strategy may be promoted."
+  ],
+  "disclaimer": "Historical research only. No paper or broker rule is changed automatically and no future return is guaranteed."
+}
