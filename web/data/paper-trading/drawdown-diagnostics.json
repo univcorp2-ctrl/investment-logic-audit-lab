@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T02:54:48.639636+00:00",
+  "generated_at": "2026-12-16T17:55:22.337338+00:00",
   "paper_only": true,
   "thresholds": {
     "portfolio_drawdown_alert_pct": -8.0,
@@ -23,7 +23,7 @@
     "unrealized_loss_pct_of_seed": 0.0,
     "max_drawdown_pct": -2.4199496907684415,
     "current_drawdown_pct": -2.4199496907684415,
-    "observations": 50
+    "observations": 51
   },
   "causes": [
     {
@@ -106,7 +106,7 @@
     "goal": "勝率の最大化ではなく、期待値・ドローダウン・再現性のバランスを改善する",
     "rule_change_allowed": true,
     "preferred_evidence_reached": false,
-    "observations": 50,
+    "observations": 51,
     "minimum_observations": 42,
     "preferred_observations": 60,
     "principles": [
