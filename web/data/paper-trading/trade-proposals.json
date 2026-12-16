@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T12:31:14.313455+09:00",
+  "generated_at": "2026-12-16T11:54:47.718185+09:00",
   "paper_only": true,
   "manual_review_required": true,
   "proposals": [
@@ -41,19 +41,19 @@
         "source_negative_reasons": ""
       },
       "technical": {
-        "price": 25765.0,
-        "price_date": "2026-12-15",
-        "sma20": 26805.5,
-        "sma60": 31735.4947,
-        "price_vs_sma20_pct": -3.8817,
-        "price_vs_sma60_pct": -18.8133,
-        "rsi14": 57.383,
-        "momentum20_pct": -5.2931,
-        "momentum60_pct": -16.9804,
-        "volatility20_pct": 96.2475,
-        "drawdown20_pct": -13.1907,
-        "average_volume20": 22199160.0,
-        "trading_value20": 595759752025.0,
+        "price": 25220.0,
+        "price_date": "2026-12-16",
+        "sma20": 26764.0,
+        "sma60": 31653.2249,
+        "price_vs_sma20_pct": -5.7689,
+        "price_vs_sma60_pct": -20.3241,
+        "rsi14": 51.484,
+        "momentum20_pct": -3.0373,
+        "momentum60_pct": -16.2577,
+        "volatility20_pct": 95.303,
+        "drawdown20_pct": -15.027,
+        "average_volume20": 21633305.0,
+        "trading_value20": 580511348675.0,
         "score": 0.0,
         "regime": "DOWNTREND",
         "positive_reasons": [
@@ -71,10 +71,10 @@
       },
       "quote": {
         "valid": false,
-        "current_price": 25750.0,
-        "quote_time": "2026-12-15T02:30:00.000Z",
+        "current_price": 25220.0,
+        "quote_time": "2026-12-16T02:30:00.000Z",
         "verification": "single-source",
-        "max_difference_pct": 0.0583,
+        "max_difference_pct": null,
         "risks": [
           "価格ソースの安全判定がfalse"
         ]
@@ -143,25 +143,26 @@
         "source_negative_reasons": ""
       },
       "technical": {
-        "price": 37750.0,
-        "price_date": "2026-12-15",
-        "sma20": 34856.25,
-        "sma60": 38171.0833,
-        "price_vs_sma20_pct": 8.302,
-        "price_vs_sma60_pct": -1.1031,
-        "rsi14": 71.0572,
-        "momentum20_pct": 19.8793,
-        "momentum60_pct": 9.4838,
-        "volatility20_pct": 90.4893,
-        "drawdown20_pct": -3.428,
-        "average_volume20": 5804950.0,
-        "trading_value20": 203457194550.0,
-        "score": 61.0,
-        "regime": "NEUTRAL",
+        "price": 36130.0,
+        "price_date": "2026-12-16",
+        "sma20": 35097.25,
+        "sma60": 38175.75,
+        "price_vs_sma20_pct": 2.9425,
+        "price_vs_sma60_pct": -5.3588,
+        "rsi14": 63.6765,
+        "momentum20_pct": 16.3607,
+        "momentum60_pct": 1.5173,
+        "volatility20_pct": 91.9288,
+        "drawdown20_pct": -7.5723,
+        "average_volume20": 5880430.0,
+        "trading_value20": 207495510650.0,
+        "score": 69.0,
+        "regime": "UPTREND",
         "positive_reasons": [
           "株価が20日移動平均を上回る",
           "20日モメンタムがプラス",
-          "60日モメンタムがプラス"
+          "60日モメンタムがプラス",
+          "RSIが過熱しすぎない強気圏"
         ],
         "risk_reasons": [
           "20日線が60日線を下回る下降基調",
@@ -171,29 +172,28 @@
       },
       "quote": {
         "valid": false,
-        "current_price": 37590.0,
-        "quote_time": "2026-12-15T02:30:00.000Z",
-        "verification": "price-discrepancy",
-        "max_difference_pct": 97.2342,
+        "current_price": 36130.0,
+        "quote_time": "2026-12-16T02:30:00.000Z",
+        "verification": "single-source",
+        "max_difference_pct": null,
         "risks": [
-          "価格ソースの安全判定がfalse",
-          "価格ソース間の差が許容値を超える"
+          "価格ソースの安全判定がfalse"
         ]
       },
       "decision": {
         "action": "SIM_SELL",
-        "confidence": 53.07,
+        "confidence": 54.67,
         "reasons": [
           "企業品質スコアが高い",
           "株価が20日移動平均を上回る",
           "20日モメンタムがプラス",
-          "60日モメンタムがプラス"
+          "60日モメンタムがプラス",
+          "RSIが過熱しすぎない強気圏"
         ],
         "risks": [
           "20日線が60日線を下回る下降基調",
           "短期ボラティリティが高い",
-          "価格ソースの安全判定がfalse",
-          "価格ソース間の差が許容値を超える"
+          "価格ソースの安全判定がfalse"
         ],
         "execution_allowed": false,
         "execution_note": "価格検証により停止"
