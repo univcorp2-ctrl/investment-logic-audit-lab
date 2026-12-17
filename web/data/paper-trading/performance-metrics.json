@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-16T17:55:21.996678+00:00",
+  "generated_at": "2026-12-17T14:16:01.168931+00:00",
   "paper_only": true,
   "sample": {
     "observations": 51,
@@ -261,49 +261,49 @@
   "benchmark": {
     "name": "TOPIX連動型上場投資信託 (1306.T proxy)",
     "symbol": "1306.T",
-    "paired_observations": 42,
+    "paired_observations": 44,
     "total_return_pct": {
-      "value": -7.535063237207518,
+      "value": -7.001250358452193,
       "status": "ok",
       "note": null
     },
     "excess_return_pct": {
-      "value": 7.927207128880753,
+      "value": 7.393394250125429,
       "status": "ok",
       "note": null
     },
     "beta": {
-      "value": 0.017680080532018347,
+      "value": 0.016929351363411567,
       "status": "ok",
       "note": null
     },
     "alpha_annual_pct": {
-      "value": 3.5065194137703877,
+      "value": 3.2581285510703473,
       "status": "ok",
       "note": null
     },
     "tracking_error_pct": {
-      "value": 27.223414730781485,
+      "value": 27.07987760351977,
       "status": "ok",
       "note": null
     },
     "information_ratio": {
-      "value": 1.6966756762637825,
+      "value": 1.5019152270808238,
       "status": "ok",
       "note": null
     },
     "correlation": {
-      "value": 0.052363873301060536,
+      "value": 0.05111589195624152,
       "status": "ok",
       "note": null
     },
     "up_capture_pct": {
-      "value": 5.258863209859813,
+      "value": 4.820162944151307,
       "status": "ok",
       "note": null
     },
     "down_capture_pct": {
-      "value": 1.245761311199423,
+      "value": 1.1942927155616674,
       "status": "ok",
       "note": null
     }
