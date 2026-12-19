@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T15:00:57.360679+00:00",
+  "generated_at": "2026-12-19T05:38:50.180467+00:00",
   "purpose": "research_only",
   "auto_adopt": false,
   "fundamental_cutoff": "2026-05-11T00:00:00+09:00",
   "evaluation_start": "2026-05-12T00:00:00+09:00",
-  "evaluation_end": "2026-12-11T00:00:00+09:00",
-  "observations": 146,
+  "evaluation_end": "2026-12-18T00:00:00+09:00",
+  "observations": 151,
   "symbols": [
     "8035.T",
     "6857.T",
@@ -34,7 +34,7 @@
     "vectorbt": {
       "available": true,
       "version": "1.1.2",
-      "validation_total_return_pct": -33.60508709529281,
+      "validation_total_return_pct": -27.36424760281161,
       "status": "validated"
     },
     "qlib_pattern": "experiment manifest only; Qlib is not installed",
@@ -45,16 +45,16 @@
       "name": "baseline_equal_weight",
       "metrics": {
         "status": "ok",
-        "observations": 146,
-        "total_return_pct": -33.60508709529281,
-        "cagr_pct": -50.6826421630979,
-        "volatility_pct": 58.34605095519802,
-        "sharpe": -0.9153103856926887,
-        "sortino": -1.3392517865740745,
+        "observations": 151,
+        "total_return_pct": -27.36424760281161,
+        "cagr_pct": -41.348711876613024,
+        "volatility_pct": 58.04861023451077,
+        "sharpe": -0.6252241404378063,
+        "sortino": -0.9124230734190701,
         "max_drawdown_pct": -50.911374136498274,
         "turnover": 0.9999999999999999,
-        "hit_rate_pct": 52.054794520547944,
-        "profit_factor": 0.8618551715156874
+        "hit_rate_pct": 52.980132450331126,
+        "profit_factor": 0.9034224875850203
       },
       "baseline_excess_pct": 0.0
     },
@@ -62,94 +62,116 @@
       "name": "trend_confirmed",
       "metrics": {
         "status": "ok",
-        "observations": 146,
-        "total_return_pct": -25.551691238237563,
-        "cagr_pct": -39.90782314596352,
-        "volatility_pct": 49.30633346290241,
-        "sharpe": -0.7813200728880638,
-        "sortino": -0.9230087832134279,
-        "max_drawdown_pct": -46.1316440460824,
-        "turnover": 44.75238095238095,
-        "hit_rate_pct": 39.726027397260275,
-        "profit_factor": 0.8609280751622265
+        "observations": 151,
+        "total_return_pct": -25.6038050543708,
+        "cagr_pct": -38.9572176815383,
+        "volatility_pct": 48.48480359300111,
+        "sharpe": -0.7706583591167908,
+        "sortino": -0.896468007611271,
+        "max_drawdown_pct": -46.169351895250145,
+        "turnover": 45.75238095238095,
+        "hit_rate_pct": 38.41059602649007,
+        "profit_factor": 0.8605527298581943
       },
-      "baseline_excess_pct": 8.053395857055246
+      "baseline_excess_pct": 1.7604425484408104
     },
     {
       "name": "quality_value",
       "metrics": {
         "status": "ok",
-        "observations": 146,
-        "total_return_pct": -20.80659534517678,
-        "cagr_pct": -33.14491224347912,
-        "volatility_pct": 56.39451495292131,
-        "sharpe": -0.4285852978620115,
-        "sortino": -0.6218106737553843,
+        "observations": 151,
+        "total_return_pct": -14.392174392619772,
+        "cagr_pct": -22.843331541134138,
+        "volatility_pct": 56.01453955347314,
+        "sharpe": -0.17986788258920217,
+        "sortino": -0.260484549776463,
         "max_drawdown_pct": -37.315720162790356,
         "turnover": 1.0,
-        "hit_rate_pct": 52.054794520547944,
-        "profit_factor": 0.9330806761227517
+        "hit_rate_pct": 52.980132450331126,
+        "profit_factor": 0.9713756123352493
       },
-      "baseline_excess_pct": 12.798491750116028
+      "baseline_excess_pct": 12.972073210191837
     },
     {
       "name": "low_volatility",
       "metrics": {
         "status": "ok",
-        "observations": 146,
-        "total_return_pct": -14.008616793069084,
-        "cagr_pct": -22.933183084044174,
-        "volatility_pct": 41.24643805265212,
-        "sharpe": -0.4237329340511463,
-        "sortino": -0.6413503360300928,
-        "max_drawdown_pct": -31.991421232944084,
-        "turnover": 13.000000000000002,
-        "hit_rate_pct": 51.369863013698634,
-        "profit_factor": 0.9349214208677049
+        "observations": 151,
+        "total_return_pct": -10.001086835629946,
+        "cagr_pct": -16.12592312471286,
+        "volatility_pct": 40.889721086348544,
+        "sharpe": -0.2242221994528356,
+        "sortino": -0.33643497687172474,
+        "max_drawdown_pct": -32.47149016791114,
+        "turnover": 13.400000000000002,
+        "hit_rate_pct": 51.65562913907284,
+        "profit_factor": 0.9649194715767989
       },
-      "baseline_excess_pct": 19.596470302223725
+      "baseline_excess_pct": 17.36316076718166
     },
     {
       "name": "inverse_volatility",
       "metrics": {
         "status": "ok",
-        "observations": 146,
-        "total_return_pct": -22.50887297719598,
-        "cagr_pct": -35.60592952249333,
-        "volatility_pct": 44.19981302937844,
-        "sharpe": -0.7721358535380783,
-        "sortino": -1.087587934641289,
-        "max_drawdown_pct": -38.29305049455116,
-        "turnover": 6.379217683002088,
-        "hit_rate_pct": 52.054794520547944,
-        "profit_factor": 0.8800952837028906
+        "observations": 151,
+        "total_return_pct": -16.563237865872814,
+        "cagr_pct": -26.081104873941563,
+        "volatility_pct": 44.080406356194516,
+        "sharpe": -0.46303458637595685,
+        "sortino": -0.6535696672934956,
+        "max_drawdown_pct": -38.293050494551174,
+        "turnover": 6.471692359925695,
+        "hit_rate_pct": 52.980132450331126,
+        "profit_factor": 0.9263887820620521
       },
-      "baseline_excess_pct": 11.096214118096828
+      "baseline_excess_pct": 10.801009736938795
     },
     {
       "name": "momentum_confirmed",
       "metrics": {
         "status": "ok",
-        "observations": 146,
-        "total_return_pct": -25.354891842260486,
-        "cagr_pct": -39.63338087974698,
-        "volatility_pct": 50.13816590089151,
-        "sharpe": -0.7544888370090944,
-        "sortino": -1.1111846604933286,
-        "max_drawdown_pct": -45.65052625425074,
-        "turnover": 59.76507936507937,
-        "hit_rate_pct": 41.0958904109589,
-        "profit_factor": 0.8760755242403733
+        "observations": 151,
+        "total_return_pct": -28.15537940134628,
+        "cagr_pct": -42.41092773139553,
+        "volatility_pct": 49.78722517416331,
+        "sharpe": -0.8577648153121322,
+        "sortino": -1.279350269051018,
+        "max_drawdown_pct": -49.79511759966621,
+        "turnover": 61.76507936507937,
+        "hit_rate_pct": 41.05960264900662,
+        "profit_factor": 0.8614374752377328
       },
-      "baseline_excess_pct": 8.250195253032324
+      "baseline_excess_pct": -0.7911317985346713
     }
   ],
   "walk_forward": {
     "status": "insufficient_history",
-    "required_days": 148,
-    "available_days": 146,
-    "windows": [],
-    "selected_strategy": null
+    "windows": [
+      {
+        "train_start": "2026-05-12T00:00:00+09:00",
+        "train_end": "2026-11-12T00:00:00+09:00",
+        "test_start": "2026-11-16T00:00:00+09:00",
+        "test_end": "2026-12-15T00:00:00+09:00",
+        "selected_strategy": "low_volatility",
+        "train_score": 0.013153537252369972,
+        "test_return_pct": -15.18827556647423
+      }
+    ],
+    "metrics": {
+      "status": "insufficient_history",
+      "observations": 21,
+      "total_return_pct": -15.18827556647423,
+      "cagr_pct": null,
+      "volatility_pct": 49.26692281668193,
+      "sharpe": null,
+      "sortino": null,
+      "max_drawdown_pct": -12.029405250793213,
+      "turnover": 0.0,
+      "hit_rate_pct": 33.33333333333333,
+      "profit_factor": 0.5452210868597914
+    },
+    "selected_strategy": "low_volatility",
+    "parameter_stability": 1.0
   },
   "research_candidate": null,
   "adoption_status": "not_eligible_operational_history",
@@ -162,8 +184,8 @@
     "effective_data_cutoff": "2026-05-11",
     "snapshot_generated_at": "2026-08-03T14:07:31.566915+09:00",
     "operational_start": "2026-08-04T00:00:00+09:00",
-    "counterfactual_observations": 146,
-    "operational_observations": 94,
+    "counterfactual_observations": 151,
+    "operational_observations": 99,
     "counterfactual_only": true
   }
 }
