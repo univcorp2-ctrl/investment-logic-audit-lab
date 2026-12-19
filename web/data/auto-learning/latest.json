@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T15:44:13.816430+00:00",
+  "generated_at": "2026-12-19T06:36:08.432348+00:00",
   "model": "gated-walk-forward-rule-selection-v1",
   "mode": "learning_only",
   "paper_only": true,
   "real_order_allowed": false,
   "candidate": {
     "strategy": "low_volatility",
-    "objective_score": -3.91364,
+    "objective_score": -3.223621,
     "metrics": {
       "status": "ok",
-      "observations": 146,
-      "total_return_pct": -14.008616793069084,
-      "cagr_pct": -22.933183084044174,
-      "volatility_pct": 41.24643805265212,
-      "sharpe": -0.4237329340511463,
-      "sortino": -0.6413503360300928,
-      "max_drawdown_pct": -31.991421232944084,
-      "turnover": 13.000000000000002,
-      "hit_rate_pct": 51.369863013698634,
-      "profit_factor": 0.9349214208677049
+      "observations": 151,
+      "total_return_pct": -10.001086835629946,
+      "cagr_pct": -16.12592312471286,
+      "volatility_pct": 40.889721086348544,
+      "sharpe": -0.2242221994528356,
+      "sortino": -0.33643497687172474,
+      "max_drawdown_pct": -32.47149016791114,
+      "turnover": 13.400000000000002,
+      "hit_rate_pct": 51.65562913907284,
+      "profit_factor": 0.9649194715767989
     },
-    "baseline_excess_pct": 19.596470302223725,
-    "sharpe_improvement": 0.49157745164154243,
+    "baseline_excess_pct": 17.36316076718166,
+    "sharpe_improvement": 0.40100194098497066,
     "drawdown_worsening_pct": 0.0,
     "proposed_overrides": {
       "buy_quality": 60.0,
@@ -66,7 +66,7 @@
     {
       "name": "operational_observations",
       "passed": false,
-      "actual": 94,
+      "actual": 99,
       "required": 169,
       "explanation": "学習126日・purge1日・OOS42日以上を確保する"
     },
@@ -80,23 +80,23 @@
     {
       "name": "oos_observations",
       "passed": false,
-      "actual": 0,
+      "actual": 21,
       "required": 42,
       "explanation": "未使用期間で十分な観測数を確保する"
     },
     {
       "name": "parameter_stability",
-      "passed": false,
-      "actual": null,
+      "passed": true,
+      "actual": 1.0,
       "required": 0.6,
       "explanation": "期間を変えても同じ候補が選ばれる"
     },
     {
       "name": "candidate_selected_oos",
-      "passed": false,
+      "passed": true,
       "actual": {
         "candidate": "low_volatility",
-        "selected": null
+        "selected": "low_volatility"
       },
       "required": "same strategy",
       "explanation": "学習期間ではなくOOS選択と一致する"
@@ -111,14 +111,14 @@
     {
       "name": "sharpe_improvement",
       "passed": true,
-      "actual": 0.49157745164154243,
+      "actual": 0.40100194098497066,
       "required": 0.15,
       "explanation": "ベースラインよりリスク調整後収益が改善する"
     },
     {
       "name": "baseline_excess",
       "passed": true,
-      "actual": 19.596470302223725,
+      "actual": 17.36316076718166,
       "required": 1.0,
       "explanation": "ベースラインに対して十分なOOS超過収益がある"
     },
@@ -131,16 +131,14 @@
     }
   ],
   "gate_summary": {
-    "passed": 4,
+    "passed": 6,
     "total": 10,
     "all_passed": false,
     "failed": [
       "operational_data_only",
       "operational_observations",
       "walk_forward",
-      "oos_observations",
-      "parameter_stability",
-      "candidate_selected_oos"
+      "oos_observations"
     ]
   },
   "confirmation": {
@@ -148,9 +146,9 @@
     "required": 2
   },
   "observations": {
-    "operational": 94,
+    "operational": 99,
     "required_operational": 169,
-    "oos": 0,
+    "oos": 21,
     "required_oos": 42
   },
   "policy": {
