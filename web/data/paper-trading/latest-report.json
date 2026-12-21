@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T22:47:10.871344+09:00",
-  "trading_date": "2026-12-18",
+  "generated_at": "2026-12-22T01:49:01.675234+09:00",
+  "trading_date": "2026-12-22",
   "mode": "simulation-execute",
   "paper_only": true,
   "disclaimer": "この処理は外部注文を送信しないデモ・シミュレーションです。表示された判断や損益は将来の利益を保証しません。",
@@ -21,7 +21,7 @@
   },
   "quote_source": {
     "endpoint": "https://valuescope-japan.pages.dev/api/quotes?compact=1",
-    "generated_at": "2026-12-18T13:47:08.478Z",
+    "generated_at": "2026-12-21T16:49:00.153Z",
     "errors": []
   },
   "config": {
@@ -513,8 +513,8 @@
       },
       "quote": {
         "valid": false,
-        "current_price": 29285.0,
-        "quote_time": "2026-12-18T06:30:00.000Z",
+        "current_price": 29975.0,
+        "quote_time": "2026-12-21T06:30:00.000Z",
         "verification": "single-source",
         "max_difference_pct": 0.0,
         "risks": [
@@ -613,8 +613,8 @@
       },
       "quote": {
         "valid": false,
-        "current_price": 38260.0,
-        "quote_time": "2026-12-18T06:30:00.000Z",
+        "current_price": 40300.0,
+        "quote_time": "2026-12-21T06:30:00.000Z",
         "verification": "single-source",
         "max_difference_pct": 0.0,
         "risks": [
@@ -714,8 +714,8 @@
       },
       "quote": {
         "valid": false,
-        "current_price": 9000.0,
-        "quote_time": "2026-12-18T06:30:00.000Z",
+        "current_price": 9260.0,
+        "quote_time": "2026-12-21T06:30:00.000Z",
         "verification": "single-source",
         "max_difference_pct": 0.0,
         "risks": [
