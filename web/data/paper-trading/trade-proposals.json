@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:50:28.883313+09:00",
+  "generated_at": "2026-12-24T23:47:56.062505+09:00",
   "paper_only": true,
   "manual_review_required": true,
   "proposals": [
@@ -41,36 +41,36 @@
         "source_negative_reasons": ""
       },
       "technical": {
-        "price": 27155.0,
-        "price_date": "2026-12-23",
-        "sma20": 27476.5,
-        "sma60": 31385.6833,
-        "price_vs_sma20_pct": -1.1701,
-        "price_vs_sma60_pct": -13.4797,
-        "rsi14": 41.1185,
-        "momentum20_pct": 14.3609,
-        "momentum60_pct": -20.0162,
-        "volatility20_pct": 71.1821,
-        "drawdown20_pct": -9.4078,
-        "average_volume20": 20350775.0,
-        "trading_value20": 559887467700.0,
-        "score": 15.0,
+        "price": 27225.0,
+        "price_date": "2026-12-24",
+        "sma20": 27596.25,
+        "sma60": 31278.0833,
+        "price_vs_sma20_pct": -1.3453,
+        "price_vs_sma60_pct": -12.9582,
+        "rsi14": 47.1127,
+        "momentum20_pct": 9.6456,
+        "momentum60_pct": -19.1681,
+        "volatility20_pct": 69.8351,
+        "drawdown20_pct": -9.1743,
+        "average_volume20": 19890805.0,
+        "trading_value20": 550217912025.0,
+        "score": 30.0,
         "regime": "DOWNTREND",
         "positive_reasons": [
-          "20日モメンタムがプラス"
+          "20日モメンタムがプラス",
+          "RSIが過熱しすぎない強気圏"
         ],
         "risk_reasons": [
           "株価が20日移動平均を下回る",
           "20日線が60日線を下回る下降基調",
-          "60日モメンタムがマイナス",
-          "短期ボラティリティが高い"
+          "60日モメンタムがマイナス"
         ],
         "missing": []
       },
       "quote": {
         "valid": false,
-        "current_price": 27155.0,
-        "quote_time": "2026-12-23T06:30:00.000Z",
+        "current_price": 27225.0,
+        "quote_time": "2026-12-24T06:30:00.000Z",
         "verification": "single-source",
         "max_difference_pct": 0.0,
         "risks": [
@@ -79,17 +79,17 @@
       },
       "decision": {
         "action": "SIM_SELL",
-        "confidence": 47.97,
+        "confidence": 50.97,
         "reasons": [
           "企業品質スコアが高い",
           "成長・安定性が良好",
-          "20日モメンタムがプラス"
+          "20日モメンタムがプラス",
+          "RSIが過熱しすぎない強気圏"
         ],
         "risks": [
           "株価が20日移動平均を下回る",
           "20日線が60日線を下回る下降基調",
           "60日モメンタムがマイナス",
-          "短期ボラティリティが高い",
           "価格ソースの安全判定がfalse"
         ],
         "execution_allowed": false,
@@ -139,19 +139,19 @@
         "source_negative_reasons": ""
       },
       "technical": {
-        "price": 37900.0,
-        "price_date": "2026-12-23",
-        "sma20": 36849.0,
-        "sma60": 38212.9167,
-        "price_vs_sma20_pct": 2.8522,
-        "price_vs_sma60_pct": -0.8189,
-        "rsi14": 46.4435,
-        "momentum20_pct": 29.2413,
-        "momentum60_pct": -7.3576,
-        "volatility20_pct": 66.5038,
-        "drawdown20_pct": -5.9553,
-        "average_volume20": 6287625.0,
-        "trading_value20": 232455320250.0,
+        "price": 37950.0,
+        "price_date": "2026-12-24",
+        "sma20": 37219.0,
+        "sma60": 38178.75,
+        "price_vs_sma20_pct": 1.9641,
+        "price_vs_sma60_pct": -0.5992,
+        "rsi14": 53.4518,
+        "momentum20_pct": 24.2226,
+        "momentum60_pct": -5.125,
+        "volatility20_pct": 65.8268,
+        "drawdown20_pct": -5.8313,
+        "average_volume20": 6269165.0,
+        "trading_value20": 233702702250.0,
         "score": 56.0,
         "regime": "NEUTRAL",
         "positive_reasons": [
@@ -167,8 +167,8 @@
       },
       "quote": {
         "valid": false,
-        "current_price": 37900.0,
-        "quote_time": "2026-12-23T06:30:00.000Z",
+        "current_price": 37950.0,
+        "quote_time": "2026-12-24T06:30:00.000Z",
         "verification": "single-source",
         "max_difference_pct": 0.0,
         "risks": [
