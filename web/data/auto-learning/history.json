@@ -132,6 +132,18 @@
       "operational_observations": 99,
       "oos_observations": 21,
       "parameter_stability": 1.0
+    },
+    {
+      "run_id": "2026-12-26T06:30:34.025611+00:00",
+      "evaluated_at": "2026-12-26T07:29:23.324377+00:00",
+      "candidate": "low_volatility",
+      "objective_score": -3.644361,
+      "all_gates_passed": false,
+      "confirmation_count": 0,
+      "mode": "learning_only",
+      "operational_observations": 104,
+      "oos_observations": 21,
+      "parameter_stability": 1.0
     }
   ]
 }
